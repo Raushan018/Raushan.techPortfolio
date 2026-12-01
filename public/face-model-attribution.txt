@@ -1,0 +1,4 @@
+Particle portrait derived from the LeePerrySmith head model distributed with the three.js examples.
+Source: https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith
+Original head scan: Lee Perry-Smith / Infinite-Realities.
+The model is used as a generic human portrait, not as a likeness of the portfolio owner.

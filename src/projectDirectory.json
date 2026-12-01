@@ -1,0 +1,252 @@
+[
+  {
+    "repository": "draftly",
+    "title": "Draftly",
+    "summary": "Rich-text editor with autosave, document search, and per-document sharing permissions.",
+    "language": "TypeScript",
+    "demo": "https://draftly-theta.vercel.app",
+    "image": "/project-previews/draftly.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "DeveloperChowk",
+    "title": "Chowk Radio",
+    "summary": "A music player with a curated YouTube playlist and ambient audio controls.",
+    "language": "TypeScript",
+    "demo": "https://developer-chowk-one.vercel.app",
+    "image": "/project-previews/developerchowk.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "National-Champ",
+    "title": "National Champ",
+    "summary": "Competition portal with applications, mock quizzes, schedules, results, and leaderboards.",
+    "language": "TypeScript",
+    "demo": "https://national-champ.vercel.app",
+    "image": "/project-previews/national-champ.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "ESchool",
+    "title": "EduManage",
+    "summary": "An institute management and learning platform that brings administration and online courses together.",
+    "language": "TypeScript",
+    "demo": "https://e-school-psi.vercel.app",
+    "image": "/project-previews/ai-artwork/eschool.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Underwater-image-enhancement",
+    "title": "Underwater Image Enhancement",
+    "summary": "Restores color and contrast in underwater photos using white balancing, sharpening, and multiscale fusion.",
+    "language": "HTML",
+    "demo": "https://underwater-image-enhancement-4i70.onrender.com/",
+    "image": "/project-previews/underwater-image-enhancement.webp",
+    "imageKind": "project"
+  },
+  {
+    "repository": "Finance-fintrack",
+    "title": "FinTrack",
+    "summary": "Personal finance dashboard for recording transactions and comparing spending by month and category.",
+    "language": "JavaScript",
+    "demo": "https://finance-fintrack.vercel.app",
+    "image": "/project-previews/finance-fintrack.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "PinPoint",
+    "title": "PinPoint Connect",
+    "summary": "Project website for finding missed connections and lost items through time-limited location pins.",
+    "language": "TypeScript",
+    "demo": "https://pinpoint-dusky.vercel.app",
+    "image": "/project-previews/pinpoint.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "Movie-Party",
+    "title": "CineSync",
+    "summary": "A watch-party app that synchronizes video playback for viewers in the same room.",
+    "language": "JavaScript",
+    "demo": "https://movie-party-bice.vercel.app",
+    "image": "/project-previews/movie-party.webp",
+    "imageKind": "project"
+  },
+  {
+    "repository": "ElevateX-smart-lift-The-Future-of-Crowd---Aware-Elevators",
+    "title": "ElevateX · Intelligent Elevator System",
+    "summary": "An ESP32 elevator prototype that uses OpenCV crowd counts to choose which floor to serve.",
+    "language": "Python",
+    "image": "/project-previews/elevatex-smart-lift-the-future-of-crowd---aware-elevators.webp",
+    "imageKind": "project"
+  },
+  {
+    "repository": "Hotel_Booking",
+    "title": "StayEase",
+    "summary": "A hotel-booking frontend with city and price filters, sorting, and locally stored booking data.",
+    "language": "JavaScript",
+    "demo": "https://hotel-booking-lemon-omega.vercel.app",
+    "image": "/project-previews/ai-artwork/hotel-booking.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "nexus",
+    "title": "Nexus",
+    "summary": "A task board with draggable cards, columns, and keyboard controls for moving tasks.",
+    "language": "JavaScript",
+    "demo": "https://nexus-nine-liard.vercel.app",
+    "image": "/project-previews/nexus.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "TMDB-2.0",
+    "title": "TMDB 2.0",
+    "summary": "Movie and series discovery with cast biographies, ratings, favorites, and watchlists.",
+    "language": "TypeScript",
+    "demo": "https://movie-rating-ebon.vercel.app",
+    "image": "/project-previews/tmdb-2-0.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "Resume-Matcher",
+    "title": "SkillMatch",
+    "summary": "Extracts skills from a resume and suggests matching job roles.",
+    "language": "TypeScript",
+    "image": "/project-previews/ai-artwork/resume-matcher.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Vector-Shift",
+    "title": "VectorShift Pipeline Assessment",
+    "summary": "A FastAPI endpoint counts pipeline nodes and edges and checks the graph for cycles.",
+    "language": "Python",
+    "image": "/project-previews/ai-artwork/vector-shift.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Smart-Farming-Assistant",
+    "title": "Smart Farming Assistant",
+    "summary": "Python project for working with sensor data and predicting irrigation needs.",
+    "language": "Python",
+    "image": "/project-previews/ai-artwork/smart-farming-assistant.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Car-Price-Prediction",
+    "title": "Car Price Prediction",
+    "summary": "A regression notebook for estimating vehicle prices from features such as brand, year, and mileage.",
+    "language": "Jupyter Notebook",
+    "image": "/project-previews/ai-artwork/car-price-prediction.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "TrigreExam",
+    "title": "TrigreExam",
+    "summary": "Learning platform with course and performance dashboards and a TypeScript authentication backend.",
+    "language": "TypeScript",
+    "image": "/project-previews/ai-artwork/trigreexam.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "DainikBhaskar",
+    "title": "Dainik Bhaskar",
+    "summary": "A campaign landing page with a multi-step registration form and date and time-slot selection.",
+    "language": "TypeScript",
+    "demo": "https://dainik-bhaskar.vercel.app",
+    "image": "/project-previews/dainikbhaskar.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "Reflektive-landing-main",
+    "title": "Reflektive",
+    "summary": "A Next.js landing page for a wellbeing product, styled with Tailwind CSS and Framer Motion.",
+    "language": "TypeScript",
+    "demo": "https://reflektive-landing-main.vercel.app",
+    "image": "/project-previews/reflektive-landing-main.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "Mobile-Animation",
+    "title": "Mobile Animation Showcase",
+    "summary": "An HTML and CSS demo that scrolls app screens in alternating directions inside phone frames.",
+    "language": "HTML",
+    "demo": "https://mobile-animation.vercel.app",
+    "image": "/project-previews/mobile-animation.webp",
+    "imageKind": "demo"
+  },
+  {
+    "repository": "ToDoList",
+    "title": "To-do List",
+    "summary": "An HTML-based to-do list project.",
+    "language": "HTML",
+    "image": "/project-previews/ai-artwork/todolist.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "amazon-clone",
+    "title": "Amazon Clone",
+    "summary": "A storefront interface inspired by Amazon.",
+    "language": "CSS",
+    "image": "/project-previews/ai-artwork/amazon-clone.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "my_portfolio",
+    "title": "RsnXfolio",
+    "summary": "A Next.js portfolio with animated sections and light and dark themes.",
+    "language": "TypeScript",
+    "image": "/project-previews/ai-artwork/my-portfolio.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Raushan.techPortfolio",
+    "title": "Raushan’s Developer Portfolio",
+    "summary": "The React portfolio you’re viewing, with selected projects, experience, and education.",
+    "language": "JavaScript",
+    "demo": "https://raushan-tech-portfolio-fjum.vercel.app/",
+    "image": "/project-previews/ai-artwork/raushan-techportfolio.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "DSA",
+    "title": "Data Structures & Algorithms",
+    "summary": "A repository for data structures and algorithms.",
+    "image": "/project-previews/ai-artwork/dsa.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "javaScript",
+    "title": "JavaScript Practice",
+    "summary": "A repository for JavaScript practice.",
+    "image": "/project-previews/ai-artwork/javascript.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Raushan.Tech_portfolio",
+    "title": "Portfolio Repository",
+    "summary": "A portfolio repository containing a README.",
+    "image": "/project-previews/ai-artwork/raushan-tech-portfolio.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Raushan018",
+    "title": "GitHub Profile",
+    "summary": "Profile README with custom artwork, a technology overview, and contact links.",
+    "image": "/project-previews/ai-artwork/raushan018.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "Rsn2711",
+    "title": "Rsn2711 Profile",
+    "summary": "A profile README with an animated introduction.",
+    "image": "/project-previews/ai-artwork/rsn2711.webp",
+    "imageKind": "generated"
+  },
+  {
+    "repository": "udithavithanage",
+    "title": "Uditha Vithanage’s Profile",
+    "summary": "Fork of Uditha Vithanage’s GitHub profile README.",
+    "fork": true,
+    "image": "/project-previews/ai-artwork/udithavithanage.webp",
+    "imageKind": "generated"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "repository": "draftly",
+    "image": "/project-previews/draftly.webp",
+    "kind": "demo",
+    "source": "https://draftly-theta.vercel.app"
+  },
+  {
+    "repository": "DeveloperChowk",
+    "image": "/project-previews/developerchowk.webp",
+    "kind": "demo",
+    "source": "https://developer-chowk-one.vercel.app"
+  },
+  {
+    "repository": "National-Champ",
+    "image": "/project-previews/national-champ.webp",
+    "kind": "demo",
+    "source": "https://national-champ.vercel.app"
+  },
+  {
+    "repository": "ESchool",
+    "image": "/project-previews/eschool.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/ESchool"
+  },
+  {
+    "repository": "Underwater-image-enhancement",
+    "image": "/project-previews/underwater-image-enhancement.webp",
+    "kind": "project",
+    "source": "src/assets/images/underwater.png"
+  },
+  {
+    "repository": "Finance-fintrack",
+    "image": "/project-previews/finance-fintrack.webp",
+    "kind": "demo",
+    "source": "https://finance-fintrack.vercel.app"
+  },
+  {
+    "repository": "PinPoint",
+    "image": "/project-previews/pinpoint.webp",
+    "kind": "demo",
+    "source": "https://pinpoint-dusky.vercel.app"
+  },
+  {
+    "repository": "Movie-Party",
+    "image": "/project-previews/movie-party.webp",
+    "kind": "project",
+    "source": "public/sync.png"
+  },
+  {
+    "repository": "ElevateX-smart-lift-The-Future-of-Crowd---Aware-Elevators",
+    "image": "/project-previews/elevatex-smart-lift-the-future-of-crowd---aware-elevators.webp",
+    "kind": "project",
+    "source": "src/assets/images/elevatex-blueprint.webp"
+  },
+  {
+    "repository": "Hotel_Booking",
+    "image": "/project-previews/hotel-booking.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Hotel_Booking"
+  },
+  {
+    "repository": "nexus",
+    "image": "/project-previews/nexus.webp",
+    "kind": "demo",
+    "source": "https://nexus-nine-liard.vercel.app"
+  },
+  {
+    "repository": "TMDB-2.0",
+    "image": "/project-previews/tmdb-2-0.webp",
+    "kind": "demo",
+    "source": "https://movie-rating-ebon.vercel.app"
+  },
+  {
+    "repository": "Resume-Matcher",
+    "image": "/project-previews/resume-matcher.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Resume-Matcher"
+  },
+  {
+    "repository": "Vector-Shift",
+    "image": "/project-previews/vector-shift.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Vector-Shift"
+  },
+  {
+    "repository": "Smart-Farming-Assistant",
+    "image": "/project-previews/smart-farming-assistant.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Smart-Farming-Assistant"
+  },
+  {
+    "repository": "Car-Price-Prediction",
+    "image": "/project-previews/car-price-prediction.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Car-Price-Prediction"
+  },
+  {
+    "repository": "TrigreExam",
+    "image": "/project-previews/trigreexam.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/TrigreExam"
+  },
+  {
+    "repository": "DainikBhaskar",
+    "image": "/project-previews/dainikbhaskar.webp",
+    "kind": "demo",
+    "source": "https://dainik-bhaskar.vercel.app"
+  },
+  {
+    "repository": "Reflektive-landing-main",
+    "image": "/project-previews/reflektive-landing-main.webp",
+    "kind": "demo",
+    "source": "https://reflektive-landing-main.vercel.app"
+  },
+  {
+    "repository": "Mobile-Animation",
+    "image": "/project-previews/mobile-animation.webp",
+    "kind": "demo",
+    "source": "https://mobile-animation.vercel.app"
+  },
+  {
+    "repository": "ToDoList",
+    "image": "/project-previews/todolist.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/ToDoList"
+  },
+  {
+    "repository": "amazon-clone",
+    "image": "/project-previews/amazon-clone.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/amazon-clone"
+  },
+  {
+    "repository": "my_portfolio",
+    "image": "/project-previews/my-portfolio.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/my_portfolio"
+  },
+  {
+    "repository": "Raushan.techPortfolio",
+    "image": "/project-previews/raushan-techportfolio.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Raushan.techPortfolio"
+  },
+  {
+    "repository": "DSA",
+    "image": "/project-previews/dsa.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/DSA"
+  },
+  {
+    "repository": "javaScript",
+    "image": "/project-previews/javascript.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/javaScript"
+  },
+  {
+    "repository": "Raushan.Tech_portfolio",
+    "image": "/project-previews/raushan-tech-portfolio.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Raushan.Tech_portfolio"
+  },
+  {
+    "repository": "Raushan018",
+    "image": "/project-previews/raushan018.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Raushan018"
+  },
+  {
+    "repository": "Rsn2711",
+    "image": "/project-previews/rsn2711.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/Rsn2711"
+  },
+  {
+    "repository": "udithavithanage",
+    "image": "/project-previews/udithavithanage.webp",
+    "kind": "repository",
+    "source": "https://github.com/Raushan018/udithavithanage"
+  }
+]

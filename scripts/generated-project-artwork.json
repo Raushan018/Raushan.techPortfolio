@@ -1,0 +1,90 @@
+{
+  "generator": "Built-in image_gen",
+  "assets": [
+    {
+      "slug": "resume-matcher",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-392ca1d6-ed54-4f5c-aeba-34e900572147.png",
+      "prompt": "Use case: photorealistic-natural. Generate one wide landscape project cover image for SkillMatch, a resume skill extraction and job matching application. Realistic editorial photograph of a clean recruitment workstation, laptop displaying a polished resume analysis interface with skill chips and job match cards, a printed resume and pen beside it, soft natural daylight, navy and teal accents, credible real materials, sharp professional photography. No people, no logos, no watermarks. This is conceptual project artwork, not a screenshot. Frame main laptop centrally, readable composition at thumbnail size. Save generated output for use in the local website project."
+    },
+    {
+      "slug": "eschool",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-828916e7-1899-4822-a8b9-df0c90455406.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for EduManage school management platform. Scene: a modern classroom with a laptop showing course administration, class schedules and student dashboard, warm daylight. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "hotel-booking",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-8f634d4a-641b-4fac-914e-54bcf9350bcf.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for StayEase hotel booking frontend. Scene: a laptop showing hotel search listings beside a room key on a boutique hotel reception counter, luxurious but natural. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "vector-shift",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-a6b03ec8-25eb-4c80-97a7-a9523cd3a58d.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for VectorShift pipeline graph assessment API. Scene: a developer workstation with a large screen displaying a clear node-and-edge workflow graph, connected processing blocks and a small validation panel, dark desk. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "smart-farming-assistant",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-39d7b162-0e93-48eb-9385-4707364d0511.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Smart Farming Assistant irrigation prediction. Scene: close-up of a real soil moisture sensor in a lush cultivated field, irrigation lines and a tablet with soil moisture analytics, morning light. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "car-price-prediction",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-43bcff4e-17d7-455f-a45f-e1b14e139ee2.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Car Price Prediction regression project. Scene: a clean modern sedan parked outside a dealership, foreground laptop displaying vehicle price trend and mileage chart, natural daylight. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "trigreexam",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-7e27a60b-a96f-423c-907e-cd7935923321.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for TrigreExam learning and performance dashboard. Scene: a study desk with textbooks, pencil and laptop showing a course dashboard and progress charts, bright soft daylight. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "todolist",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-40ab5ab6-92be-4dd9-8937-f52536f569e7.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for To-do List web project. Scene: a minimalist desk with a laptop showing a tidy task list with checkboxes, a notebook and small desk plant. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "amazon-clone",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-ee41c655-72e4-4401-9b3f-7ad5b3d5a5b6.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Amazon-inspired storefront frontend. Scene: a realistic online shopping setup, laptop showing a generic ecommerce catalog with product tiles, small shipping boxes, headphones and a houseplant, no brand logos. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "my-portfolio",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-3927a9ca-c371-451b-9202-aa7e53851928.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for RsnXfolio developer portfolio. Scene: a stylish laptop on a clean desk displaying a polished dark developer portfolio homepage, abstract blue artwork on the screen, afternoon light. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "raushan-techportfolio",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-f0a1c08a-28ca-4ac3-8248-cef02bfdaaf3.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Raushan developer portfolio. Scene: a realistic desktop monitor showing a dark navy portfolio with lime green typographic accents, keyboard and tasteful home-office desk. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "dsa",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-2fa164ed-d437-402d-a709-ddcaef669624.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Data Structures and Algorithms repository. Scene: a software engineer desk with monitor showing a binary search tree and adjacent code editor, notebook with neat algorithm sketches, realistic daylight. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "javascript",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-819c2068-aced-424c-8cb8-250b7b6b0a1e.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for JavaScript Practice repository. Scene: close-up of a laptop displaying JavaScript source code with syntax highlighting and a small browser preview, warm developer desk lighting. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "raushan-tech-portfolio",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-f861b9a9-3777-4cb2-9b99-62c35707ad24.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Portfolio Repository. Scene: a clean laptop showing a minimalist developer profile page, warm desk textures and a few programming books, professional home office photography. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "raushan018",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-b4059842-8bd0-4e08-8cb4-3d353dd85619.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for GitHub developer profile README. Scene: a realistic programmer workstation with a monitor showing a dark developer profile, technology badges and a contribution grid, blue ambient lighting, no real logos. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "rsn2711",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-b7042218-ff8e-45ac-82be-3d70e033a63d.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Animated developer profile README. Scene: a laptop showing a creative developer profile with colorful abstract header artwork, code editor on a second monitor in the background, realistic desk photo. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    },
+    {
+      "slug": "udithavithanage",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a23262-2b12-70e3-ae82-335082342f32\\exec-a7267f0a-b81f-4cbf-af04-9562dde55d12.png",
+      "prompt": "Use case: photorealistic-natural. Asset: wide landscape website project card cover for Open source profile README fork. Scene: a realistic monitor showing an open source profile page and branching source control graph in a calm shared developer workspace, no people. Premium editorial photography, believable physical materials and lighting, central subject composed clearly at small thumbnail size. Conceptual project artwork rather than a claimed actual application screenshot. No watermarks, no giant text captions, no people. Generate one image, not a collage."
+    }
+  ]
+}
