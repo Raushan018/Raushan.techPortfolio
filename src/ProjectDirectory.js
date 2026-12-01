@@ -98,6 +98,7 @@ export default function ProjectDirectory() {
                 {matches.map(
                   ({
                     repository,
+                    hideSource,
                     title,
                     summary,
                     language,
@@ -110,7 +111,12 @@ export default function ProjectDirectory() {
                       <a
                         className="directory-preview-link"
                         tabIndex={copy > 0 ? -1 : undefined}
-                        href={demo || `${profile.github}/${repository}`}
+                        href={
+                          demo ||
+                          (!hideSource
+                            ? `${profile.github}/${repository}`
+                            : undefined)
+                        }
                         aria-label={`Preview ${title}`}
                       >
                         <ProjectPreview
@@ -122,25 +128,31 @@ export default function ProjectDirectory() {
                       <div className="directory-card-body">
                         <div className="directory-title">
                           <h3>
-                            <a
-                              href={`${profile.github}/${repository}`}
-                              tabIndex={copy > 0 ? -1 : undefined}
-                            >
-                              {title}
-                            </a>
+                            {hideSource ? (
+                              title
+                            ) : (
+                              <a
+                                href={`${profile.github}/${repository}`}
+                                tabIndex={copy > 0 ? -1 : undefined}
+                              >
+                                {title}
+                              </a>
+                            )}
                           </h3>
                           {language && <span>{language}</span>}
                           {fork && <span>Fork</span>}
                         </div>
                         <p>{summary}</p>
                         <div className="directory-links">
-                          <a
-                            href={`${profile.github}/${repository}`}
-                            tabIndex={copy > 0 ? -1 : undefined}
-                            aria-label={`View ${repository} on GitHub`}
-                          >
-                            GitHub
-                          </a>
+                          {!hideSource && (
+                            <a
+                              href={`${profile.github}/${repository}`}
+                              tabIndex={copy > 0 ? -1 : undefined}
+                              aria-label={`View ${repository} on GitHub`}
+                            >
+                              GitHub
+                            </a>
+                          )}
                           {demo && (
                             <a
                               href={demo}

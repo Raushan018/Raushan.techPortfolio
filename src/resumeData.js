@@ -23,8 +23,7 @@ export const projects = [
     image: `${process.env.PUBLIC_URL}/project-previews/pinpoint.webp`,
     imageAlt:
       "PinPoint Connect demo homepage with its reconnect through shared places introduction",
-    live: "https://www.pinpointconnect.app/",
-    github: "https://github.com/Raushan018/PinPoint"
+    live: "https://www.pinpointconnect.app/"
   },
   {
     id: "cinesync",

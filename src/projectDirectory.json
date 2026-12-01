@@ -55,6 +55,7 @@
   },
   {
     "repository": "PinPoint",
+    "hideSource": true,
     "title": "PinPoint Connect",
     "summary": "Project website for finding missed connections and lost items through time-limited location pins.",
     "language": "TypeScript",
@@ -140,6 +141,7 @@
   },
   {
     "repository": "TrigreExam",
+    "hideSource": true,
     "title": "TrigreExam",
     "summary": "Learning platform with course and performance dashboards and a TypeScript authentication backend.",
     "language": "TypeScript",
@@ -157,6 +159,7 @@
   },
   {
     "repository": "Reflektive-landing-main",
+    "hideSource": true,
     "title": "Reflektive",
     "summary": "A Next.js landing page for a wellbeing product, styled with Tailwind CSS and Framer Motion.",
     "language": "TypeScript",
